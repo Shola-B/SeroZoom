@@ -4043,6 +4043,7 @@ function animate() {
   controls.update();
   
   if (typeof updateLabelLOD === 'function') updateLabelLOD();
+  if (typeof updateSizeLegend === 'function') updateSizeLegend();
   renderer.render(scene, camera);
   
   // Throttle labels to every 3rd frame
